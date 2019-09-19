@@ -1,0 +1,3 @@
+Node.js relies on callback functions in order to act asynchronously, and the standard way to do so is using error-first callback functions. This means that every callback function is passed two arguments: the first being an error and the second being the successful response data. If no error occurs, the first argument can be set to 'null' so that the data can be returned in the second argument.
+
+If an error is thrown, the callback function can choose to ignore, handle, or propagate the error depending on how the function is written. With this type of error handling in place, it's then possible to call multiple callback functions at the same time or in a queue, as needed. 
