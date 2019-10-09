@@ -1,0 +1,3 @@
+The EventEmitter module in Node allows us to incorporate Event-Driven Programming into projects. To use it, we import the events module and create a new object from the class. Then we write the functions that we want to use as event listeners, and call them with the EventEmitters _on_ listener. We trigger events then with the _emit_ method. 
+
+You can also remove listeners from events using the _removeListener_ or _removeAllListeners_ methods. It's important to name your functions that you use as event listeners so it's easy to reference them if they need to be removed. 
