@@ -1,0 +1,3 @@
+React components can be written as either a function or a class. One of the main differences between the two is the syntax. Class components also require React to be extended. One of the main benefits of class components is that you set and change the state. If a state is needed, you'll need to use a class component or pass it up to the parent component and down via props. 
+
+However, functional components are easier to read and test and are considered best practices. 
