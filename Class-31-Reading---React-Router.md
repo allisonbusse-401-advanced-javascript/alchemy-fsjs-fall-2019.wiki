@@ -1,0 +1,3 @@
+React router is a rewrite of React that provides a simple way to create single-page applications. By installing the react-router-dom package, we can set up our app and use different URL paths with corresponding components so the app will display different things depending on what the URL window says, but not have to create multiple pages. 
+
+We set this up by setting a <Router> (BrowswerRouter) on the App component, and then declaring the different <Routes> with a path and the component to use. We can use 'exact' to specify broad paths should only be used when matched exactly. 
