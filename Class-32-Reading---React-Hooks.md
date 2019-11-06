@@ -1,0 +1,3 @@
+React's useState hook provides a much simpler and more efficient way to set and change state in React components, including allowing for the use of state in functional components. 
+
+We can declare new state variables with a const declaration that takes the name of the state and the function that will be used to update it. For example, for a counter state, we would declare const [count, setCount]. In order to use the built-in state hook, we would set this declaration equal to useState(). useState takes one argument which is the initial state. It doesn't have to be set as an object, it can just be the value that would be in the key/value pair. 
