@@ -1,0 +1,3 @@
+Redux actions are payloads of information that allow the sharing of data from the application to the store by using store.dispatch(). Actions are POJOs that include a type property and any payload, which can have a key of whatever you want to send. 
+
+Action creators are functions that create actions and simply return an action. You can dispatch actions by passing the result of the action creator to the dispatch() function. 
