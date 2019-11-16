@@ -1,0 +1,3 @@
+Instead of using connect() with Redux, you can use Redux hooks to connect actions and dispatches from the reducer to the containers of your app. The main hooks to use are:
+* useSelector() - use instead of mapStateToProps. Declare a variable for each part of state and call the state's selector function.
+* useDispatch() - use instead of mapDispatchToProps. Declare a variable for each function that calls a dispatch to an action. 
